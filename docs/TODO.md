@@ -89,3 +89,8 @@
 - 2026-05-27: `README.md` / `README_JP.md` のDeepWikiリンク確認とGit差分確認を完了。コミット作成後にTODOへコミット証跡を追記する。
 - 2026-05-27: タスクブランチコミット `e073696` を作成。TODO gate 実行後に最終チェック状態を同期する。
 - 2026-05-27: TODO gate pre-final をPASSし、最終チェック完了状態へ更新。
+
+## README-POSITIONING-002
+- 2026-12-17: 着手。日英READMEの目的・AIエージェントとの関係・保守方針を整理する。94件の既存索引、スポンサー条件、外部貢献受付方針は維持する。
+- Status: in_progress
+- 対象: `README.md`、`README_JP.md`、`docs/DESIGN.md`、`docs/TODO.md`。
