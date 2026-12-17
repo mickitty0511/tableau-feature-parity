@@ -3,25 +3,30 @@
 <a href="README_JP.md"><img src="https://img.shields.io/badge/ドキュメント-日本語-white.svg" alt="JA doc"/></a>
 <a href="https://deepwiki.com/mickitty0511/tableau-feature-parity"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki" /></a>
 
-This repository systematically documents and analyzes feature differences between Tableau Cloud and Tableau Desktop to support Tableau users' decision-making.
+An independent, bilingual reference for the practical differences between Tableau Cloud web authoring and Tableau Desktop. It helps Tableau practitioners choose the right environment for a task, understand limitations, and maintain existing analytics without having to rediscover the same differences.
 
-## Project Overview
+## Why this project matters
 
-Tableau Cloud and Tableau Desktop are designed for different environments and offer varying feature sets. This project aims to provide detailed documentation of feature differences based on actual user experiences, helping Tableau users make informed decisions.
+Tableau's [official feature comparison](https://help.tableau.com/current/online/en-us/server_desktop_web_edit_differences.htm) provides a useful starting point. Day-to-day work, however, also depends on the exact operations available, differences in menus and workflows, and the consequences of those differences for authoring, publishing, maintenance, migration, and training.
 
-## Why This Project Matters
+This project documents those differences through hands-on observation. Each article describes the relevant behavior, practical use cases, and, where available, screenshots or animated demonstrations. The English and Japanese articles make this knowledge accessible to a wider Tableau community.
 
-Tableau's official help provides a valuable [Web Authoring and Tableau Desktop Feature Comparison](https://help.tableau.com/current/online/en-us/server_desktop_web_edit_differences.htm). That official page is a starting point, but it summarizes core authoring functionality and does not cover every practical difference between the desktop and web environments.
+## Relevance to AI-assisted analytics
 
-In real organizational use, the hard question is often more concrete: which exact feature is available, which operation is missing, which menu moved, and which workflow becomes slower or less comfortable because Cloud and Desktop do not behave the same way. These gaps can affect training, handover, troubleshooting, dashboard maintenance, and the everyday confidence of teams that rely on Tableau for business work.
+As AI agents increasingly assist with analytics and authoring, knowing which operations are actually supported in each product environment becomes important. An agent should distinguish an unavailable operation from an alternative workflow, and should not assume that a Desktop capability is also available in Cloud.
 
-This project matters because those operational differences are not just a list of product capabilities. They are the small but costly frictions that appear when people try to edit, format, publish, explain, or maintain Tableau workbooks under real work constraints. Keeping this comparison current requires hands-on verification, screenshots, version checks, article maintenance, and time. Sponsorship helps keep that practical knowledge available to teams before they lose hours rediscovering the same differences.
+The existing articles are a human-readable reference. A future direction is to make their findings easier for AI tools to consume by introducing structured capability metadata, explicit product-version and verification information, and checks for consistency between the English and Japanese articles. These are proposed improvements, not currently available MCP tools or a claim of automated product coverage.
 
-## What and How This Project Makes
+The maintainer also contributes independently to [Tableau's official MCP server](https://github.com/tableau/tableau-mcp), with [upstream pull requests](https://github.com/tableau/tableau-mcp/pulls?q=is%3Apr+author%3Amickitty0511) covering data lineage, Prep flow authoring, refresh scheduling, metric retrieval, and other analytics workflows. That work complements this reference: MCP exposes capabilities to agents, while accurate documentation helps people and agents understand product boundaries. Those pull requests are separate from this repository and are subject to upstream review.
 
-This project turns observed Tableau Cloud / Tableau Desktop feature and operation differences into reusable articles. Each article is based on actual operations that could be observed, compared, and documented, so readers can understand not only whether a feature exists, but how the experience changes when they try to use it.
+## Maintenance priorities
 
-The goal is to make this repository the page people can share when someone asks, "What should we check when Tableau behaves differently?" Anyone can open the comparison, find the relevant feature, and apply it to Tableau-based work such as authoring, review, migration planning, internal support, and team enablement.
+- Recheck documented behavior as Tableau releases change and refresh outdated screenshots and examples.
+- Keep English and Japanese articles aligned and validate the feature index and article links.
+- Explore machine-readable capability descriptions that preserve evidence, limitations, and uncertainty.
+- Use AI-assisted development to reduce repetitive documentation work and improve validation, while retaining hands-on product verification.
+
+These activities aim to keep the reference useful to Tableau users, teams, and developers building AI-assisted analytics. See [Contributing](CONTRIBUTING.md) for the current contribution policy and the sponsorship section below for ways to support maintenance.
 
 ## Feature Classification
 
